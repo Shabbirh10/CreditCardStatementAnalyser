@@ -3,6 +3,7 @@
 Upload a bank statement PDF and get a spending dashboard plus a chat assistant you can ask about your transactions. Uses a scikit-learn classifier for categories and Gemini for fallback PDF parsing and chat.
 
 ![SmartSpend dashboard](assets/screenshot_dashboard.jpg)
+![SmartSpend chat](assets/screenshot_terminal.jpg)
 
 ## Run it
 
